@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Diaconis and Miclo's spectral-gap conjecture: failure of unimodality and a square-root law"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-dm2013c13?version=2"
+license: "CC-BY-4.0"

@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25423971-diaconis-and-miclo-s-spectral-gap-conjecture-failure-of-unimodality-and-a/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25423971-diaconis-and-miclo-s-spectral-gap-conjecture-failure-of-unimodality-and-a/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25423971-diaconis-and-miclo-s-spectral-gap-conjecture-failure-of-unimodality-and-a",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423971-diaconis-and-miclo-s-spectral-gap-conjecture-failure-of-unimodality-and-a/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "op-dm2013c13"
+}
