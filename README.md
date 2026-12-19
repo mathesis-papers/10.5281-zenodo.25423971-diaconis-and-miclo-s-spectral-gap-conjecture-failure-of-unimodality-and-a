@@ -5,13 +5,15 @@
 Fourier analysis of a four-speed walk on Z/11Z refutes the unimodality assertion of Diaconis and Miclo’s Conjecture 1.3 (p. 580). The strict dip in the absolute spectral gap persists under Cartesian powers and full preimages with odd-order kernel. For every finite abelian group with a symmetric generating set of d ≥ 2 speeds, we prove that the maximum gap lies between √λ(L)/(8√d) and 4√λ(L), where λ(L) is the absolute gap of the ordinary walk. The dependence on d in the lower bound is sharp up to a constant.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25423972](https://doi.org/10.5281/zenodo.25423972)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25423971](https://doi.org/10.5281/zenodo.25423971)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [op-dm2013c13](https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-dm2013c13?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Diaconis and Miclo's spectral-gap conjecture: failure of unimodality and a square-root law. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-dm2013c13?version=2
+Haobo Ma, Wenlin Zhang (2026). Diaconis and Miclo's spectral-gap conjecture: failure of unimodality and a square-root law. Mathesis, version 2. https://doi.org/10.5281/zenodo.25423972
 
 ## Statement progress
 
